@@ -1,0 +1,15 @@
+{% extends 'polls/base.html' %}
+
+{% block isi_konten %}
+    <h1>Selamat Datang di Halaman Utama</h1>
+    <p>Halo, {{ nama_pengguna }}! Ini adalah konten yang ditulis dari index.html.</p>
+    
+    <h3>Daftar Polling Saat Ini:</h3>
+    <ul>
+        {% for pertanyaan in list_polling %}
+            <li>{{ pertanyaan }}</li>
+        {% empty %}
+            <li>Belum ada pertanyaan.</li>
+        {% endfor %}
+    </ul>
+{% endblock isi_konten %}

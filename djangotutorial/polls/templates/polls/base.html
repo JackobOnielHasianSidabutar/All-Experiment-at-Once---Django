@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aplikasi Polling Kita</title>
+    <style>
+        body { font-family: sans-serif; margin: 40px; background-color: #f4f4f9; }
+        nav { background: #333; padding: 15px; color: white; border-radius: 5px; }
+        nav a { color: white; margin-right: 15px; text-decoration: none; font-weight: bold; }
+        .container { background: white; padding: 20px; margin-top: 20px; border-radius: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        footer { margin-top: 40px; color: #777; font-size: 12px; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/polls/">Home Polls</a>
+        <a href="/admin/">Admin Panel</a>
+        <a href="/polls/detail/">Detail Pengisian</a>
+    </nav>
+
+    <div class="container">
+        {% block isi_konten %}
+        {% endblock isi_konten %}
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Proyek Django Ajah. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
