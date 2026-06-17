@@ -1,0 +1,24 @@
+{% extends 'polls/base.html' %}
+
+{% block isi_konten %}
+<div class="container" style="margin-top: 30px;">
+    <h2>Upload Gambar untuk Diproses</h2>
+    
+    <form method="POST" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="mb-3">
+            <label for="formFile" class="form-label">Pilih file gambar (PNG/JPG)</label>
+            <input class="form-control" type="file" id="formFile" name="gambar" required>
+        </div>
+        <button type="submit" class="btn btn-primary">Proses Gambar</button>
+    </form>
+
+    <hr>
+
+    {% if url_gambar %}
+        <h3>Hasil Pemrosesan:</h3>
+        <p>Gambar berhasil diunggah!</p>
+        <img src="{{ url_gambar }}" alt="Hasil Proses" style="max-width: 500px; height: auto;">
+    {% endif %}
+</div>
+{% endblock isi_konten %}
