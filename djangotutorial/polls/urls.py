@@ -9,6 +9,7 @@ urlpatterns = [
     path('detail/', views.detail, name='detail'),
     path('results/', views.results, name="results"),
     path('emi/', views.emi, name="emi"),
+    #path('datapeserta/', views.datapeserta, name="datapeserta")
     #path('login/', views.login, name="login")  
 ]
 
