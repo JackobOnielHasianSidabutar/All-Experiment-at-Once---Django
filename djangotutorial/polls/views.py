@@ -55,6 +55,9 @@ def emi(request):
 def results(request):
     return HttpResponse("The result of the current poll is here.")
 
+def datapeserta(request):
+    return render(request, 'polls/datapeserta.html')
+
 #def login(request){
 #    return render(request, );
 #}
